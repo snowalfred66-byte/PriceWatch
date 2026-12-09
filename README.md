@@ -43,7 +43,7 @@ PriceWatch/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/snowalfred66-byte/PriceWatch.git
 ```
 
 2. Enter the project directory:
